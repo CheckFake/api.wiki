@@ -1,0 +1,5 @@
+- Niveau 1 (Rouge) : Contenu très peu fiable
+- Niveau 2 (Orange) : Contenu peu fiable
+- Niveau 3 (Jaune) : Contenu incertain
+- Niveau 4 (Vert clair) : Contenu fiable
+- Niveau 5 (Vert foncé) : Contenu très fiable
